@@ -1,23 +1,16 @@
-import logo from './logo.svg';
+import react from 'react';
 import './App.css';
 
 function App() {
+  let favfoods=["Biriyani","Mandi","Ice cream","Shawarma"]
+  let message=["Select a food that you love"]
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+    
+      <button onClick={() => {  console.log("I love " + favfoods[0]); }}> Click Me</button>
+
+      <p>{message}</p>
+
     </div>
   );
 }
